@@ -1,0 +1,32 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 虚拟环境
+.venv/
+venv/
+
+# 环境变量和密钥
+.env
+.env.*
+!.env.example
+
+# PyCharm / macOS
+.idea/
+.DS_Store
+
+# 测试、覆盖率、静态检查缓存
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# 日志和本地数据库
+*.log
+*.db
+*.sqlite3
+
+# 构建产物
+build/
+dist/
+*.egg-info/
